@@ -6,8 +6,9 @@ User Login Page
 
 sender 
 
--Register and Login
--book a parcel
--Enter receiver information.
--Enter Parcel Details
--Select delivery Location
+- Register and Login
+- book a parcel
+- Enter receiver information.
+- Enter Parcel Details
+- Select delivery Location
+- user can track the parcel
